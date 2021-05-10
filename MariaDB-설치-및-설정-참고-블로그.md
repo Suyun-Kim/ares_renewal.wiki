@@ -1,0 +1,1 @@
+https://velog.io/@devyang97/CentOS-8-MariaDB-%EC%84%A4%EC%B9%98
