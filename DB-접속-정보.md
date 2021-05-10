@@ -1,5 +1,5 @@
-# 한수윤 매니저
+# 한수윤
  * ELLE / aresteam!
 
-# 김수윤 매니저
+# 김수윤
  * DARECAGA / aresteam!
